@@ -14,7 +14,6 @@
     }
   },
   "scripts": {
-    "postinstall": "node postinstall.js",
     "build": "echo '✓ no build step (stopgap: the CI coverage-badge job runs `npm run build`)'",
     "build:ci": "echo '✓ no build step'",
     "test": "node tests/run-vitest.mjs",
@@ -43,7 +42,7 @@
   },
   "files": [
     "index.js",
-    "postinstall.js",
+    "install-service.js",
     "wol-proxy.service",
     "README.md",
     "LICENSE"

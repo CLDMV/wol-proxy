@@ -14,6 +14,10 @@
  *
  */
 
+if (process.argv[2] === 'install-service' && require.main === module) {
+	process.exit(require('./install-service').main());
+}
+
 const express = require('express');
 const wol = require('wake_on_lan');
 const app = express();
