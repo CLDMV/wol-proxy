@@ -29,7 +29,7 @@ export default defineConfig({
 		reporters: ["dot"],
 		coverage: {
 			provider: "v8",
-			include: ["index.js"],
+			include: ["index.js", "install-service.js"],
 			exclude: ["**/*.json", "tests/**", "**/* - Copy.js"],
 			reporter: ["text", "html", "json-summary", "json"]
 		}

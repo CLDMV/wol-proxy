@@ -118,31 +118,42 @@ node index.js
 
 ---
 
-## 🛠 Running as a System Service (Ubuntu, CentOS, Fedora, etc.)
+## 🛠 Running as a System Service
 
-After installing `wol-proxy` globally with npm, it will automatically **attempt to install a systemd service** during post-install (on compatible Linux systems).
+Installing `wol-proxy` never touches your system services. Setting up the service is a separate step you run yourself.
 
-If successful, you’ll see a confirmation message and can start the service immediately.
+### Linux with systemd (Ubuntu, Debian, CentOS, Fedora, etc.)
+
+After installing globally with npm, run:
+
+```bash
+wol-proxy install-service
+```
+
+It prints the commands, then runs them with `sudo` (you may get a password prompt):
+
+```bash
+sudo cp "$(npm root -g)/@cldmv/wol-proxy/wol-proxy.service" /etc/systemd/system/wol-proxy.service
+sudo systemctl daemon-reload
+```
+
+Use `wol-proxy install-service --print` to only print them. The command exits with an error and changes nothing if systemd isn't running. If you'd rather do it by hand, run the two commands above yourself.
+
+Then enable and start the service:
+
+```bash
+sudo systemctl enable --now wol-proxy
+```
+
+### macOS and Windows
+
+There is no automatic setup. Run `wol-proxy` under launchd (macOS) or a service manager such as NSSM (Windows) if you want it in the background.
+
+### Other init systems (OpenRC, runit, s6)
+
+Not automated either. `wol-proxy.service` in the package is a reference for the command to run (`wol-proxy`, with `PORT` set if needed).
 
 ---
-
-### ✅ 1. Manual Setup (if automatic setup fails or is skipped)
-
-You can still manually enable the service using the bundled `.service` file:
-
-```bash
-sudo cp $(npm root -g)/@cldmv/wol-proxy/wol-proxy.service /etc/systemd/system/wol-proxy.service
-```
-
-> This copies the service file from the global npm module into the systemd directory.
-
-### ✅ 2. Enable and start the service
-
-```bash
-sudo systemctl daemon-reload
-sudo systemctl enable wol-proxy
-sudo systemctl start wol-proxy
-```
 
 ### 🔍 Check service status
 
