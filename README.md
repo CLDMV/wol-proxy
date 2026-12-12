@@ -6,18 +6,17 @@ Use it as a local utility or run it on a remote VM to expose WoL via an HTTP API
 
 ## ✨ What's New
 
-### Latest: v1.0.12 (November 2026)
+### Latest: v1.0.13 (December 2026)
 
-- **No system changes during `npm install` ([#78](https://github.com/CLDMV/wol-proxy/pull/78))** — the `postinstall` hook that ran `sudo` to install the systemd unit on every install is gone. Set up the service with `wol-proxy install-service` (or `--print` to see the commands); it refuses cleanly when systemd isn't running. Fixes [#3](https://github.com/CLDMV/wol-proxy/issues/3).
-- **express 5.3.0 and a declared Node.js floor** — `engines.node` is `>=18.0.0`, express 5's own floor, and express moves to 5.3.0 for the `qs` and `proxy-addr` fixes ([#67](https://github.com/CLDMV/wol-proxy/pull/67), [#80](https://github.com/CLDMV/wol-proxy/pull/80)). The rest is dev tooling and CI.
-- [View full v1.0.12 Changelog](https://github.com/CLDMV/wol-proxy/blob/master/docs/changelog/v1/v1.0.12.md)
+- **Dev tooling bump, no runtime change** — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 2.1.0, plus the `mark-implemented-dev` workflow and a `cla.yml` sync ([#82](https://github.com/CLDMV/wol-proxy/pull/82), [#84](https://github.com/CLDMV/wol-proxy/pull/84), [#85](https://github.com/CLDMV/wol-proxy/pull/85), [#87](https://github.com/CLDMV/wol-proxy/pull/87)). The published package is unchanged.
+- [View full v1.0.13 Changelog](https://github.com/CLDMV/wol-proxy/blob/master/docs/changelog/v1/v1.0.13.md)
 
 ### Recent Releases
 
+- **v1.0.12** (November 2026) — `npm install` no longer runs `sudo` (set up the service with `wol-proxy install-service`), express 5.3.0 and `engines.node` `>=18.0.0` ([Changelog](https://github.com/CLDMV/wol-proxy/blob/master/docs/changelog/v1/v1.0.12.md))
 - **v1.0.11** (October 2026) — dev-only: `vitest` and `@vitest/coverage-v8` 5.0.3 in the lockfile; no runtime change ([Changelog](https://github.com/CLDMV/wol-proxy/blob/master/docs/changelog/v1/v1.0.11.md))
 - **v1.0.10** (October 2026) — dev-tooling bumps: `@cldmv/fix-headers` 2.2.0, `@cldmv/configs` 1.2.4 and `@cldmv/vitest-runner` 1.5.3; no file headers and no runtime code changed ([Changelog](https://github.com/CLDMV/wol-proxy/blob/master/docs/changelog/v1/v1.0.10.md))
 - **v1.0.9** (October 2026) — CI only: the in-repo PR mirror job now always runs and reports under a non-required name instead of being skipped ([Changelog](https://github.com/CLDMV/wol-proxy/blob/master/docs/changelog/v1/v1.0.9.md))
-- **v1.0.8** (October 2026) — CI only: a skipped PR-run mirror job no longer satisfies the `✅ Required PR Check` ruleset gate ([Changelog](https://github.com/CLDMV/wol-proxy/blob/master/docs/changelog/v1/v1.0.8.md))
 
 📚 **For complete version history and detailed release notes, see the [docs/changelog/](https://github.com/CLDMV/wol-proxy/tree/master/docs/changelog/) folder.**
 
