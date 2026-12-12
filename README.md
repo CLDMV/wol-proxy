@@ -8,7 +8,7 @@ Use it as a local utility or run it on a remote VM to expose WoL via an HTTP API
 
 ### Latest: v1.0.13 (December 2026)
 
-- **Dev tooling bump, no runtime change** — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 2.0.0, plus the `mark-implemented-dev` workflow and a `cla.yml` sync ([#82](https://github.com/CLDMV/wol-proxy/pull/82), [#84](https://github.com/CLDMV/wol-proxy/pull/84), [#85](https://github.com/CLDMV/wol-proxy/pull/85), [#87](https://github.com/CLDMV/wol-proxy/pull/87)). The published package is unchanged.
+- **Dev tooling bump, no runtime change** — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 2.1.0, plus the `mark-implemented-dev` workflow and a `cla.yml` sync ([#82](https://github.com/CLDMV/wol-proxy/pull/82), [#84](https://github.com/CLDMV/wol-proxy/pull/84), [#85](https://github.com/CLDMV/wol-proxy/pull/85), [#87](https://github.com/CLDMV/wol-proxy/pull/87)). The published package is unchanged.
 - [View full v1.0.13 Changelog](https://github.com/CLDMV/wol-proxy/blob/master/docs/changelog/v1/v1.0.13.md)
 
 ### Recent Releases
