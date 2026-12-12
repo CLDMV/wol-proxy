@@ -52,7 +52,7 @@
     "wake_on_lan": "^1.0.0"
   },
   "devDependencies": {
-    "@cldmv/configs": "^1.7.0",
+    "@cldmv/configs": "^1.7.1",
     "@cldmv/fix-headers": "^2.6.4",
     "@cldmv/vitest-runner": "^2.1.0",
     "@vitest/coverage-v8": "^5.1.2",
