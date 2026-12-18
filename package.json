@@ -1,6 +1,6 @@
 {
   "name": "@cldmv/wol-proxy",
-  "version": "1.0.13",
+  "version": "1.0.14",
   "description": "A simple, cross-platform Wake-on-LAN (WoL) HTTP proxy that lets you power on devices on your network by sending an HTTP request.",
   "main": "index.js",
   "engines": {
@@ -54,7 +54,7 @@
   "devDependencies": {
     "@cldmv/configs": "^1.7.1",
     "@cldmv/fix-headers": "^2.6.4",
-    "@cldmv/vitest-runner": "^2.1.0",
+    "@cldmv/vitest-runner": "^2.2.2",
     "@vitest/coverage-v8": "^5.1.2",
     "vitest": "^5.1.2"
   },
