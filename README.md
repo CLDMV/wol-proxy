@@ -173,11 +173,8 @@ journalctl -u wol-proxy -f
 
 ## 📜 License
 
-This project is licensed under the GNU General Public License v3.0 (GPL-3.0).
+This project is licensed under the Apache License 2.0 (Apache-2.0).
 
-You may use, modify, and redistribute this software under the terms of the GPL-3.0 license.
-
-See the full license text in the [LICENSE](./LICENSE) file or at  
-https://www.gnu.org/licenses/gpl-3.0.html
+See the full license text in the [LICENSE](./LICENSE) file or at https://www.apache.org/licenses/LICENSE-2.0
 
 © 2025 CLDMV
