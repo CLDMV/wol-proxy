@@ -6,17 +6,17 @@ Use it as a local utility or run it on a remote VM to expose WoL via an HTTP API
 
 ## ✨ What's New
 
-### Latest: v1.0.14 (December 2026)
+### Latest: v1.0.15 (December 2026)
 
-- **Test runner bump, no runtime change** — `@cldmv/vitest-runner` moves to 2.2.2, which loads `flatted` from its own dependencies and passes a `--config` through to the coverage merge ([#93](https://github.com/CLDMV/wol-proxy/pull/93), [#95](https://github.com/CLDMV/wol-proxy/pull/95)). Dev dependency only; no runtime code changed.
-- [View full v1.0.14 Changelog](https://github.com/CLDMV/wol-proxy/blob/master/docs/changelog/v1/v1.0.14.md)
+- **Dev tooling only** — `@cldmv/fix-headers` 2.9.0, `@cldmv/configs` 1.8.1 and `@cldmv/vitest-runner` 2.2.4 ([#97](https://github.com/CLDMV/wol-proxy/pull/97), [#99](https://github.com/CLDMV/wol-proxy/pull/99), [#100](https://github.com/CLDMV/wol-proxy/pull/100), [#102](https://github.com/CLDMV/wol-proxy/pull/102)). No runtime code changed.
+- [View full v1.0.15 Changelog](https://github.com/CLDMV/wol-proxy/blob/master/docs/changelog/v1/v1.0.15.md)
 
 ### Recent Releases
 
+- **v1.0.14** (December 2026) — `@cldmv/vitest-runner` 2.2.2 (dev dependency only); no runtime change ([Changelog](https://github.com/CLDMV/wol-proxy/blob/master/docs/changelog/v1/v1.0.14.md))
 - **v1.0.13** (December 2026) — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 2.1.0, plus the `mark-implemented-dev` workflow; no runtime change ([Changelog](https://github.com/CLDMV/wol-proxy/blob/master/docs/changelog/v1/v1.0.13.md))
 - **v1.0.12** (November 2026) — `npm install` no longer runs `sudo` (set up the service with `wol-proxy install-service`), express 5.3.0 and `engines.node` `>=18.0.0` ([Changelog](https://github.com/CLDMV/wol-proxy/blob/master/docs/changelog/v1/v1.0.12.md))
 - **v1.0.11** (October 2026) — dev-only: `vitest` and `@vitest/coverage-v8` 5.0.3 in the lockfile; no runtime change ([Changelog](https://github.com/CLDMV/wol-proxy/blob/master/docs/changelog/v1/v1.0.11.md))
-- **v1.0.10** (October 2026) — dev-tooling bumps: `@cldmv/fix-headers` 2.2.0, `@cldmv/configs` 1.2.4 and `@cldmv/vitest-runner` 1.5.3; no file headers and no runtime code changed ([Changelog](https://github.com/CLDMV/wol-proxy/blob/master/docs/changelog/v1/v1.0.10.md))
 
 📚 **For complete version history and detailed release notes, see the [docs/changelog/](https://github.com/CLDMV/wol-proxy/tree/master/docs/changelog/) folder.**
 
