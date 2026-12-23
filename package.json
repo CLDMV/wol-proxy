@@ -1,6 +1,6 @@
 {
   "name": "@cldmv/wol-proxy",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "description": "A simple, cross-platform Wake-on-LAN (WoL) HTTP proxy that lets you power on devices on your network by sending an HTTP request.",
   "main": "index.js",
   "engines": {
@@ -31,7 +31,7 @@
   },
   "keywords": [],
   "author": "Shinrai <git@cldmv.net> (http://cldmv.net)",
-  "license": "GPL-3.0",
+  "license": "Apache-2.0",
   "type": "commonjs",
   "bugs": {
     "url": "https://github.com/CLDMV/wol-proxy/issues"
@@ -52,9 +52,9 @@
     "wake_on_lan": "^1.0.0"
   },
   "devDependencies": {
-    "@cldmv/configs": "^1.7.1",
-    "@cldmv/fix-headers": "^2.6.4",
-    "@cldmv/vitest-runner": "^2.2.2",
+    "@cldmv/configs": "^1.8.1",
+    "@cldmv/fix-headers": "^2.9.0",
+    "@cldmv/vitest-runner": "^2.2.4",
     "@vitest/coverage-v8": "^5.1.2",
     "vitest": "^5.1.2"
   },
